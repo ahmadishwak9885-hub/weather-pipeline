@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: raw
+    database: WEATHER
+    schema: RAW
+    tables:
+      - name: silver_weather
+models:
+  - name: fct_weather
+    columns:
+      - name: weather_key
+        data_tests: [unique, not_null]
+  - name: dim_city
+    columns:
+      - name: city
+        data_tests: [unique, not_null]

@@ -1,0 +1,12 @@
+oracledb
+requests
+confluent-kafka
+pandas
+pyarrow
+boto3
+azure-identity
+azure-storage-file-datalake
+pytest
+ruff
+dbt-snowflake
+anthropic

@@ -1,0 +1,11 @@
+weather:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SF_ACCOUNT') }}"
+      user: "{{ env_var('SF_USER') }}"
+      private_key_path: "{{ env_var('SF_KEY_PATH') }}"
+      database: WEATHER
+      warehouse: COMPUTE_WH
+      schema: "{{ env_var('DBT_SCHEMA', 'DEV') }}"
